@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: example-api
+spec:
+  containers:
+    - name: example-api
+      image: s4lm4n95/example-api:v1
+      ports:
+        - containerPort: 3300
