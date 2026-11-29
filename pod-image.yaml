@@ -5,6 +5,6 @@ metadata:
 spec:
   containers:
     - name: example-api
-      image: s4lm4n95/example-api:v3
+      image: s4lm4n95/example-api:v4
       ports:
         - containerPort: 3300
