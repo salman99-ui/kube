@@ -7,7 +7,8 @@ spec:
     - ReadWriteOnce
   capacity:
     storage: 2Gi
-  hostPath: /data/location
+  hostPath: 
+    path: /data/location
 
 ---
 
