@@ -58,7 +58,7 @@ spec:
             name: app-config
       volumeMounts:
         - name: data-volume
-          path: /data
+          mountPath: /data
       resources:
         requests:
           cpu: 1000m
