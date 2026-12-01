@@ -1,7 +1,23 @@
 apiVersion: v1
+kind: Service
+metadata:
+  name: example-api-service
+spec:
+  selector:
+    matchLabels:
+      app: example-app
+
+  ports:
+    - port: 80
+      targetPort: 3300
+
+---
+apiVersion: v1
 kind: Pod
 metadata:
   name: example-api
+  labels:
+    app: example-app
 spec:
   containers:
     - name: example-api
