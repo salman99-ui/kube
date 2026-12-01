@@ -19,7 +19,7 @@ spec:
             - containerPort: 80
 
 ---
-apiVersion: autoscalling/v2
+apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
   name: hpa-pod
