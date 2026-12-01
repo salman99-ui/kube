@@ -4,8 +4,7 @@ metadata:
   name: example-api-service
 spec:
   selector:
-    matchLabels:
-      app: example-app
+    app: example-app
 
   ports:
     - port: 80
